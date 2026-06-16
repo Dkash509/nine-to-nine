@@ -2,11 +2,11 @@
 
 *Fresh. Flavorful. Always Yours.*
 
-A delivery app for **9TO9 Shawarma** ([@9to9sharwama](https://www.instagram.com/9to9sharwama/)) — a shawarma & platter shop in Zambia with its own express delivery branch. Customers browse and order; the kitchen manages orders from a dashboard and assigns one of the shop's own riders for delivery.
+A delivery app for **9TO9 Shawarma** ([@9to9sharwama](https://www.instagram.com/9to9sharwama/))  a shawarma & platter shop in Zambia with its own express delivery branch. Customers browse and order; the kitchen manages orders from a dashboard and assigns one of the shop's own riders for delivery.
 
 Built with React Native (Expo) so a single codebase ships to **Android and iOS**.
 
-Shop line (from the IG flyer): **+260 978 884 148** — wired into the app's "Call the shop" button.
+Shop line (from the IG flyer): **+260 978 884 148**  wired into the app's "Call the shop" button.
 
 ---
 
@@ -25,20 +25,20 @@ Shop line (from the IG flyer): **+260 978 884 148** — wired into the app's "Ca
 
 ### Seller / Kitchen
 - Live order queue grouped by stage (New · In kitchen · Ready · Out for delivery)
-- Stat strip — live orders, today's count, today's revenue, average prep time
+- Stat strip  live orders, today's count, today's revenue, average prep time
 - Order detail with one-tap progression: Accept → Cook → Ready → **Assign rider** → Delivered
-- Rider assignment form (name + phone) when an order is ready — the customer immediately sees who's coming
+- Rider assignment form (name + phone) when an order is ready  the customer immediately sees who's coming
 - One-tap call the customer or the rider (`tel:` links)
 - Reject with confirmation
-- **Menu manager** — toggle any item in/out of stock; customers see the change immediately
+- **Menu manager**  toggle any item in/out of stock; customers see the change immediately
 - Notification badge for new orders
 
 ### Delivery
 9TO9 runs its **own express delivery branch**, so dispatch is in-house: when an order is marked ready, the kitchen types the rider's name and phone and sends it out. The rider's details appear on the customer's tracking screen with a call button.
 
 ### Other things worth knowing
-- Single source of truth for orders — when a customer places one, the seller sees it instantly (shared AsyncStorage via Zustand `persist`)
-- Orange (`#FF6B1A`) and white theme, with hand-drawn SVG icons (food categories, bike rider, chef, fire, sparkle, etc.) — no stock Material icons
+- Single source of truth for orders  when a customer places one, the seller sees it instantly (shared AsyncStorage via Zustand `persist`)
+- Orange (`#FF6B1A`) and white theme, with hand-drawn SVG icons (food categories, bike rider, chef, fire, sparkle, etc.)  no stock Material icons
 - Shawarma + platter photography pulled from Unsplash (`images.unsplash.com`)
 - Currency: ZMW with `K` prefix
 - Short human-readable order codes (e.g. `99-XK4PM`) so customers can quote them on the phone
@@ -47,15 +47,15 @@ Shop line (from the IG flyer): **+260 978 884 148** — wired into the app's "Ca
 
 ## Suggested next features (not built yet)
 
-- **Push notifications** for new orders (Expo Notifications) — so the kitchen never misses one
-- **Mobile money STK push** — Airtel Money & MTN MoMo direct collection APIs (you'll need a merchant code)
-- **Live rider GPS** — give riders a tiny rider app or share location via WhatsApp link
-- **Scheduled orders** — pick a delivery time later today
-- **Multi-branch support** — the IG post mentions a dedicated delivery branch; model branches per order
+- **Push notifications** for new orders (Expo Notifications)  so the kitchen never misses one
+- **Mobile money STK push**  Airtel Money & MTN MoMo direct collection APIs (you'll need a merchant code)
+- **Live rider GPS**  give riders a tiny rider app or share location via WhatsApp link
+- **Scheduled orders**  pick a delivery time later today
+- **Multi-branch support**  the IG post mentions a dedicated delivery branch; model branches per order
 - **Reviews & ratings** after delivery
 - **Daily specials / promo codes**
 - **Receipt SMS** via Africa's Talking or Twilio
-- A real **backend** (Supabase/Firebase) so customer and kitchen devices sync over the internet — right now state is shared on one device for demo purposes
+- A real **backend** (Supabase/Firebase) so customer and kitchen devices sync over the internet  right now state is shared on one device for demo purposes
 
 ---
 
