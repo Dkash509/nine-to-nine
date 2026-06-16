@@ -1,0 +1,49 @@
+{
+  "cli": {
+    "version": ">= 12.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": { "EXPO_PUBLIC_APP_VARIANT": "customer" }
+    },
+    "customer-preview": {
+      "distribution": "internal",
+      "channel": "customer-preview",
+      "android": { "buildType": "apk" },
+      "env": { "EXPO_PUBLIC_APP_VARIANT": "customer" }
+    },
+    "staff-preview": {
+      "distribution": "internal",
+      "channel": "staff-preview",
+      "android": { "buildType": "apk" },
+      "env": { "EXPO_PUBLIC_APP_VARIANT": "staff" }
+    },
+    "rider-preview": {
+      "distribution": "internal",
+      "channel": "rider-preview",
+      "android": { "buildType": "apk" },
+      "env": { "EXPO_PUBLIC_APP_VARIANT": "rider" }
+    },
+    "customer-production": {
+      "channel": "customer-production",
+      "autoIncrement": true,
+      "env": { "EXPO_PUBLIC_APP_VARIANT": "customer" }
+    },
+    "staff-production": {
+      "channel": "staff-production",
+      "autoIncrement": true,
+      "env": { "EXPO_PUBLIC_APP_VARIANT": "staff" }
+    },
+    "rider-production": {
+      "channel": "rider-production",
+      "autoIncrement": true,
+      "env": { "EXPO_PUBLIC_APP_VARIANT": "rider" }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
