@@ -6,19 +6,16 @@
 const VARIANTS = {
   customer: {
     name: '9TO9 Shawarma',
-    slug: 'nine-to-nine',
     id: 'app.nineto9.customer',
     scheme: 'nineto9',
   },
   staff: {
     name: '9TO9 Kitchen',
-    slug: 'nine-to-nine-staff',
     id: 'app.nineto9.staff',
     scheme: 'nineto9staff',
   },
   rider: {
     name: '9TO9 Rider',
-    slug: 'nine-to-nine-rider',
     id: 'app.nineto9.rider',
     scheme: 'nineto9rider',
   },
@@ -40,7 +37,6 @@ module.exports = ({ config }) => {
   return {
     ...config,
     name: v.name,
-    slug: v.slug,
     scheme: v.scheme,
     plugins: [...(config.plugins ?? []), ...sentryPlugin],
     ios: {

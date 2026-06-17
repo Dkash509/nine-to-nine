@@ -46,6 +46,13 @@
       "image": "./assets/splash-logo.png",
       "resizeMode": "contain",
       "backgroundColor": "#FFFFFF"
-    }
+    },
+    "extra": {
+      "appVariant": "customer",
+      "eas": {
+        "projectId": "09b12ce5-7adf-46d4-a6db-c9f3121022c6"
+      }
+    },
+    "owner": "dkash509"
   }
 }
